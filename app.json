@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Road",
+    "slug": "road",
+    "scheme": "road",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0E0F11",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.road",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Road uses motion to feel when your car hits a pothole.",
+        "UIBackgroundModes": [
+          "location",
+          "audio"
+        ],
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Road uses your location to pin potholes and warn you about the ones ahead.",
+          "locationAlwaysAndWhenInUsePermission": "Road uses your location in the background so it can warn you about potholes while your phone is locked or you are using another app.",
+          "locationAlwaysPermission": "Road uses your location in the background so it can warn you about potholes while your phone is locked or you are using another app.",
+          "isIosBackgroundLocationEnabled": true
+        }
+      ],
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0E0F11",
+          "image": "./assets/icon.png",
+          "imageWidth": 160
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

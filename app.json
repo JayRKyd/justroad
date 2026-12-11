@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Road",
+    "name": "Just Road",
     "slug": "road",
     "scheme": "road",
     "version": "0.1.0",
@@ -10,7 +10,7 @@
     "backgroundColor": "#0E0F11",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.yourcompany.justroad",
+      "bundleIdentifier": "com.jayrkyd.justroad",
       "infoPlist": {
         "NSMotionUsageDescription": "Road uses motion to feel when your car hits a pothole.",
         "UIBackgroundModes": [

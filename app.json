@@ -10,7 +10,7 @@
     "backgroundColor": "#0E0F11",
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.yourcompany.road",
+      "bundleIdentifier": "com.yourcompany.justroad",
       "infoPlist": {
         "NSMotionUsageDescription": "Road uses motion to feel when your car hits a pothole.",
         "UIBackgroundModes": [
@@ -51,6 +51,17 @@
     ],
     "experiments": {
       "typedRoutes": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "20957336-9f51-4e42-8330-27763113fd52"
+      }
+    },
+    "owner": "jayrkyd"
   }
 }

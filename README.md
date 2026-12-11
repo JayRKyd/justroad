@@ -50,7 +50,7 @@ npm install
 cp .env.example .env          # leave empty to run on the phone only
 ```
 
-Change `bundleIdentifier` in `app.json` to your own before the first build.
+The iOS bundle identifier is set in `app.json`. It cannot change once the app exists in App Store Connect.
 
 Development build on your iPhone (needs a Mac with Xcode, phone plugged in):
 
